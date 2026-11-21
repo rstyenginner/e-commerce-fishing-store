@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Brand: deep ocean teal, mewakili tema air & mancing */
+    --color-brand-50: #eefdfc;
+    --color-brand-100: #d1f7f4;
+    --color-brand-200: #a5eeea;
+    --color-brand-300: #6fe0da;
+    --color-brand-400: #3cc9c3;
+    --color-brand-500: #16a9a5;
+    --color-brand-600: #0f8885;
+    --color-brand-700: #0c6c6a;
+    --color-brand-800: #0d5654;
+    --color-brand-900: #0e4645;
+    --color-brand-950: #082d2c;
+
+    /* Accent: amber/jingga seperti senja di tepi air, untuk CTA & aksen */
+    --color-accent-50: #fff8eb;
+    --color-accent-100: #ffedc2;
+    --color-accent-200: #ffdb8a;
+    --color-accent-300: #ffc34d;
+    --color-accent-400: #ffab1f;
+    --color-accent-500: #f78f08;
+    --color-accent-600: #d9720a;
+    --color-accent-700: #b4560c;
+    --color-accent-800: #8f4310;
+    --color-accent-900: #753911;
+
+    /* Ink: navy gelap untuk sidebar & footer admin */
+    --color-ink-950: #081321;
+    --color-ink-900: #0b1b2b;
+    --color-ink-800: #122840;
+    --color-ink-700: #1a3a5c;
+    --color-ink-600: #244d78;
+}
